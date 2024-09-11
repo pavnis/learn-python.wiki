@@ -1,5 +1,3 @@
-Welcome to the learn-python wiki! 
-
 We will go through the concepts in following order. 
 
 ### System Setup
@@ -88,3 +86,6 @@ Install Python, Visual Basic Code, Github Account, Clone Repo.
 8. **Metaprogramming**
    - Introspection
    - Dynamic Code Execution
+
+
+### We will learn about implementing projects. 
